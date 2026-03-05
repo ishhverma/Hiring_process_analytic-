@@ -66,5 +66,3 @@ Hiring-Process-Analytics
 **Ishu Verma**
 Data Analytics Trainee
 March 2026
-
-✅ If youwant, I can also **make a shorter LinkedIn project description (3–4 lines)** that **attracts recruiters more**.
